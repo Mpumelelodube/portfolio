@@ -23,14 +23,21 @@ export function Navigation() {
           ))}
         </ul>
       </nav>
-      <a
-        className="btn btn--ghost"
-        href="https://drive.google.com"
-        target="_blank"
-        rel="noreferrer"
-      >
-        View résumé
-      </a>
+      {/*<a*/}
+      {/*  className="btn btn--ghost"*/}
+      {/*  href="https://drive.google.com"*/}
+      {/*  target="_blank"*/}
+      {/*  rel="noreferrer"*/}
+      {/*>*/}
+      {/*  View résumé*/}
+      {/*</a>*/}
+        <a
+            className="btn btn--ghost"
+            target="_blank"
+            rel="noreferrer"
+        >
+            View résumé
+        </a>
     </header>
   )
 }
